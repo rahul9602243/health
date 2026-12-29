@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* 3D Showcase Utilities */
+.scene-3d {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.depth-layer-1 {
+  transform: translateZ(26px);
+}
+
+.depth-layer-2 {
+  transform: translateZ(48px);
+}
+
+.depth-layer-3 {
+  transform: translateZ(66px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preserve-3d {
+    transform: none !important;
+  }
+}
+
+/* Subtle horizontal scrollbar hiding for Care by Concern row */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Nari Vita — Period Care First",
+  "short_name": "Nari Vita",
+  "description": "Women's cycle care, at-home cramp relief sessions, 24/7 emergency pharmacy SOS, and PCOD/PCOS Guard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#B53D4D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
