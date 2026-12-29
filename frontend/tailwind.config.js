@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
     extend: {
@@ -26,7 +27,7 @@ export default {
         },
         surface: {
           DEFAULT: '#FFFFFF',
-          paper: '#F8F7F4',
+          paper: '#F6F4EF',
           line: '#E2E5E9',
         },
       },

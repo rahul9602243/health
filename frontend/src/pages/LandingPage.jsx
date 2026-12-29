@@ -119,7 +119,7 @@ export default function LandingPage() {
   };
 
   return (
-    <div className="bg-surface-paper">
+    <div className="bg-transparent">
       {/* Hero Section: 3D Showcase + Quick-Action Callback Card */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 lg:pt-12 lg:pb-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -129,10 +129,10 @@ export default function LandingPage() {
                 <span className="w-1.5 h-1.5 rounded-full bg-brand" />
                 <span>Serving {city} · Hindi &amp; English Care</span>
               </div>
-              <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-ink leading-[1.12]">
+              <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-ink dark:text-white leading-[1.12]">
                 Calm, practical period care—built around every phase of your cycle.
               </h1>
-              <p className="text-base text-ink-muted max-w-2xl leading-relaxed">
+              <p className="text-base text-ink-muted dark:text-slate-300 max-w-2xl leading-relaxed">
                 Track your cycle privately, book certified female guides at home or women-only 11 AM–3 PM gym slots, monitor PCOD/PCOS patterns, and reach verified 24/7 pharmacies in minutes.
               </p>
             </div>
@@ -158,7 +158,7 @@ export default function LandingPage() {
           </div>
 
           {/* Right Side Quick-Action Booking / Callback Card */}
-          <aside className="lg:col-span-4 bg-white border border-surface-line rounded-xl p-6 lg:sticky lg:top-24 shadow-[0_14px_34px_-18px_rgba(20,25,31,0.14)]">
+          <aside className="lg:col-span-4 bg-white dark:bg-[#161E28] border border-surface-line dark:border-slate-700 rounded-xl p-6 lg:sticky lg:top-24 shadow-[0_14px_34px_-18px_rgba(20,25,31,0.14)]">
             <div className="pb-4 mb-5 border-b border-surface-line">
               <p className="text-xs font-semibold uppercase tracking-wider text-clinical">Quick Care Callback</p>
               <h2 className="text-xl font-bold text-ink mt-1">Speak with a female care coordinator</h2>
@@ -249,7 +249,7 @@ export default function LandingPage() {
       </section>
 
       {/* Horizontal Trust Strip */}
-      <section className="bg-white border-y border-surface-line">
+      <section className="bg-white/90 dark:bg-[#11161D]/90 border-y border-surface-line dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {TRUST_STRIP.map((item) => {
             const Icon = item.icon;
@@ -273,7 +273,7 @@ export default function LandingPage() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-brand">Targeted Support</p>
-            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink mt-1">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink dark:text-white mt-1">
               Care by Phase &amp; Concern
             </h2>
           </div>
@@ -307,11 +307,11 @@ export default function LandingPage() {
       </section>
 
       {/* Numbered 01 / 02 / 03 How It Works */}
-      <section className="bg-white border-y border-surface-line py-14">
+      <section className="bg-white/90 dark:bg-[#11161D]/90 border-y border-surface-line dark:border-slate-800 py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-10 max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-wider text-clinical">How It Works</p>
-            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink mt-1">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink dark:text-white mt-1">
               Structured care in three straightforward steps
             </h2>
           </div>
@@ -337,7 +337,7 @@ export default function LandingPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="mb-6 max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-clinical">Preventive Screening</p>
-          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink mt-1">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink dark:text-white mt-1">
             Uncover Early with PCOD/PCOS Guard
           </h2>
           <p className="text-sm text-ink-muted mt-2 leading-relaxed">

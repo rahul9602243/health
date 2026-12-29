@@ -14,7 +14,7 @@ const GOALS = [
 ];
 
 export default function AuthOnboardingPage() {
-  const { user, login, signup, updateUser, city } = useAuth();
+  const { user, login, loginDemo, signup, updateUser, city } = useAuth();
   const navigate = useNavigate();
 
   const [mode, setMode] = useState('login');
@@ -161,6 +161,14 @@ export default function AuthOnboardingPage() {
                 Create Account
               </button>
             </div>
+
+                        <button
+              type="button"
+              onClick={() => { loginDemo(); navigate('/dashboard'); }}
+              className="w-full mb-4 py-2.5 px-4 text-sm font-semibold rounded-md bg-clinical-soft border border-clinical-border text-clinical hover:opacity-90 transition-opacity"
+            >
+              Try Demo Account (Ananya Sharma — Day 2)
+            </button>
 
             <h1 className="text-2xl font-bold text-ink">
               {mode === 'login' ? 'Sign in to Nari Vita' : 'Create your private care profile'}

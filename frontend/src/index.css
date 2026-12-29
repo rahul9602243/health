@@ -15,11 +15,35 @@
   html {
     scroll-behavior: smooth;
   }
+
+  body {
+    @apply bg-[#F6F4EF] text-ink transition-colors duration-200;
+  }
+
+  html.dark body {
+    background-color: #0D1117;
+    color: #F0F3F6;
+  }
 }
 
-/* 3D Showcase Utilities */
+/* Rich subtle page background texture */
+.bg-wellness-light {
+  background-color: #F6F4EF;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 10% 0%, rgba(181, 61, 77, 0.06), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(19, 106, 99, 0.06), transparent 55%);
+}
+
+html.dark .bg-wellness-light {
+  background-color: #0D1117;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 10% 0%, rgba(181, 61, 77, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(19, 106, 99, 0.14), transparent 55%);
+}
+
+/* Enhanced 3D Showcase Utilities */
 .scene-3d {
-  perspective: 1200px;
+  perspective: 1400px;
 }
 
 .preserve-3d {
@@ -27,24 +51,52 @@
 }
 
 .depth-layer-1 {
-  transform: translateZ(26px);
+  transform: translateZ(30px);
 }
 
 .depth-layer-2 {
-  transform: translateZ(48px);
+  transform: translateZ(56px);
 }
 
 .depth-layer-3 {
-  transform: translateZ(66px);
+  transform: translateZ(82px);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .preserve-3d {
-    transform: none !important;
+@keyframes slowOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
   }
 }
 
-/* Subtle horizontal scrollbar hiding for Care by Concern row */
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateZ(82px) translateY(0px);
+  }
+  50% {
+    transform: translateZ(82px) translateY(-5px);
+  }
+}
+
+.orbit-ring {
+  animation: slowOrbit 36s linear infinite;
+}
+
+.float-3d {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preserve-3d,
+  .orbit-ring,
+  .float-3d {
+    transform: none !important;
+    animation: none !important;
+  }
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
